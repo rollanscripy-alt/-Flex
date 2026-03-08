@@ -1,0 +1,69 @@
+nav {
+  background-color: #f9f9f9; /* Очень светлый серый фон */
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Распределяем элементы по краям */
+  font-family: sans-serif; /* Используем простой шрифт */
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex; /* Выстраиваем пункты меню в ряд */
+  align-items: center;
+}
+
+nav li {
+  margin-right: 20px; /* Отступ между пунктами */
+}
+
+nav a {
+  text-decoration: none;
+  color: #4a4a4a; /* Темно-серый цвет текста */
+  font-weight: 500; /* Чуть более жирный шрифт */
+}
+
+/* Стили для кнопок (Sign In, Get Started, Register/Login) */
+.button {
+  background-color: #6759ea; /* Фиолетовый цвет */
+  color: #fff; /* Белый текст */
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px; /* Скругленные углы */
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block; /* Чтобы можно было задавать размеры и отступы */
+}
+
+.button:hover {
+  opacity: 0.8; /* Небольшое затемнение при наведении */
+}
+
+/* Стили для логотипа */
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #6759ea;
+}
+
+/* Стили для поля поиска */
+.search-input {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-right: 10px;
+}
+
+/* Дополнительные стили для конкретных секций меню (если нужно) */
+.menu-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.menu-icons > svg {
+    width: 25px;
+}
